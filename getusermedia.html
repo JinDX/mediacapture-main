@@ -5893,11 +5893,10 @@ window.onload = async () =&gt; {
       logical OR of the {{MediaDevices/[[kindsAccessibleMap]]}}<var>[kind]</var> value and all
       the {{MediaDevices/[[devicesAccessibleMap]]}}<var>[deviceId]</var> values for devices of
       that kind.</li>
-      <li>Define any<var>&lt;kind&gt;Live</var> (e.g. <var>anyAudioLive</var>,
-      <var>anyVideoLive</var>) to be the logical OR of the
-      {{MediaDevices/[[kindsAccessibleMap]]}}<var>[kind]</var> value and all the
-      {{MediaDevices/[[devicesLiveMap]]}}<var>[deviceId]</var> values for devices of that
-      kind.</li>
+      <li>Define <var>any&lt;kind&gt;Live</var> (e.g. <var>anyAudioLive</var>,
+      <var>anyVideoLive</var>) to be <code>true</code> if
+      {{MediaDevices/[[devicesLiveMap]]}}<var>[deviceId]</var> is <code>true</code>
+      for at least one device of that kind, and <code>false</code> otherwise.</li>
     </ul>
     <p>Define <var>anyAccessible</var> to be the logical OR of all
     <var>any&lt;kind&gt;Accessible</var> values.</p>
